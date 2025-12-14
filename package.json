@@ -13,7 +13,7 @@
     "framer-motion": "^12.7.4",
     "mini-svg-data-uri": "^1.4.4",
     "motion": "^12.7.4",
-    "next": "15.3.1",
+    "next": "15.3.8",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "simplex-noise": "^4.0.3",
